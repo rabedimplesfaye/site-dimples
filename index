@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<title>My Emptech Experience as an ABM Student</title>
+		<link rel="stylesheet"href="styles.css">		
+	</head>
+	<body>	
+		<h1>My Emptech Experience as an ABM Student</h1>	
+		<h3>Dimples Faye</h5>
+        	<div><p>As an ABM student, My experience in Emptech was iniatially challenging because I wasn`t familiar with computers, even though my course involves IT. I thought it would be tough, but I realized it was manageable, especially with classmates who were supportive and fun to be around. We'd laugh together and help each other out. Over time, I mastered computer skills, which made me happy. There were times when some classmates would get frustrated or confused, and others would be nervous about our Sir's jokes, but we'd all end up laughing together. And also I'm proud of my accomplishments and the skills I've developed. I'm excited to apply these skills in real-world settings and pursue my passion, where I can drive innovation and make a meaningful impact.</p></h2>
+	<img src="dimples.png" height="300"></div>
+	<button onclick="kinsaynaghilak()">Click here and I will tell you something.</button>
+	<script src="script.js"></script>
+
+
+	</body>
+	
+</html>

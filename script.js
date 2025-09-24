@@ -1,0 +1,3 @@
+function kinsaynaghilak() {
+	alert("saranghae!");
+}
